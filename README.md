@@ -139,6 +139,17 @@ The best open source AI automation tools matter because teams increasingly want 
 
 ---
 
+#### [NeoMundi community node for n8n](https://github.com/neomundi-io/n8n-nodes-neomundi)
+> **Description:** Checks model token usage locally inside n8n workflows and can optionally submit a measurement.
+
+- **GitHub:** [github.com/neomundi-io/n8n-nodes-neomundi](https://github.com/neomundi-io/n8n-nodes-neomundi)
+- **Stars:** 0 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** ![GitHub last commit](https://img.shields.io/github/last-commit/neomundi-io/n8n-nodes-neomundi)
+- **Category:** Workflow Automation and Agent Orchestration
+- **Best for:** Checking local token usage in an automated workflow.
+
 ### MCP Servers, Tool Use, and Integration Layers
 
 #### [apify-mcp-server](https://github.com/apify/apify-mcp-server)
