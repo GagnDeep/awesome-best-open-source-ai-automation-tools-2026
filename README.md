@@ -258,6 +258,17 @@ The best open source AI automation tools matter because teams increasingly want 
 
 ---
 
+#### [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)
+> **Description:** Gives MCP clients access to the measurement API and validates the returned records.
+
+- **GitHub:** [github.com/neomundi-io/neomundi-measurement-mcp](https://github.com/neomundi-io/neomundi-measurement-mcp)
+- **Stars:** 0 ⭐
+- **Language:** JavaScript
+- **License:** MIT
+- **Last Commit:** ![GitHub last commit](https://img.shields.io/github/last-commit/neomundi-io/neomundi-measurement-mcp)
+- **Category:** MCP Servers, Tool Use, and Integration Layers
+- **Best for:** Retrieving measurements from an MCP client.
+
 ### Engineering, Ops, and Developer Automation
 
 #### [codescan](https://github.com/codescan-ai/codescan)
